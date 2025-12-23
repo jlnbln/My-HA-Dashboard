@@ -106,6 +106,25 @@ sensor:
       
 </pre>
 
+Time of Day sensor:
+<pre>
+template:
+  - sensor:
+      - name: "Time of day"
+        unique_id: time_of_day
+        state: >-
+          {% set h = now().hour %}
+          {% if 5 <= h < 12 %}
+            morning
+          {% elif 12 <= h < 18 %}
+            day
+          {% elif 18 <= h < 23 %}
+            evening
+          {% else %}
+            night
+          {% endif %}
+</pre>
+
 ---
 
 ## 🙌 Credits
