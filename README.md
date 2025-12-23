@@ -125,6 +125,19 @@ template:
           {% endif %}
 </pre>
 
+And sensor.time:
+
+<pre>
+template:
+  - trigger:
+      - platform: time_pattern
+        minutes: "/1"
+    sensor:
+      - name: "Time"
+        unique_id: hacasa_time_hhmm
+        state: "{{ now().strftime('%H:%M') }}"
+</pre>
+
 ---
 
 ## 🙌 Credits
