@@ -9222,7 +9222,7 @@ views:
             styles: |
               .navbar {
                 --navbar-primary-color: var(--purple-color);
-                background: var(--contrast2);
+                background: var(--contrast1);
               }
           - type: vertical-stack
             cards:
@@ -17369,7 +17369,7 @@ views:
             styles: |
               .navbar {
                 --navbar-primary-color: var(--green-color);
-                background: var(--contrast2);
+                background: var(--contrast1);
               }
           - type: heading
             icon: mdi:music
@@ -21632,7 +21632,7 @@ views:
             styles: |
               .navbar {
                 --navbar-primary-color: var(--red-color);
-                background: var(--contrast2);
+                background: var(--contrast1);
               }
           - type: heading
             heading: Security
@@ -25213,7 +25213,7 @@ views:
             styles: |
               .navbar {
                 --navbar-primary-color: var(--blue-color);
-                background: var(--contrast2);
+                background: var(--contrast1);
               }
           - type: vertical-stack
             cards:
@@ -27682,7 +27682,7 @@ views:
             styles: |
               .navbar {
                 --navbar-primary-color: var(--yellow-color);
-                background: var(--contrast2);
+                background: var(--contrast1);
               }
           - type: heading
             icon: mdi:lightning-bolt
